@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">ร้านนมสดทำจากนมสด สด - ร้านนมกลางคืน นั่งชิล แฮงก์เอาต์</title>
+    <meta name="description" content="ร้านนมสดทำจากนมสด สด ร้านนมกลางคืนบรรยากาศดี นั่งชิลกับแก๊งเพื่อน พร้อมเมนูนมสด ของหวาน และเครื่องดื่มอีกเพียบ">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img src="assets/logo.png" alt="ร้านนมสดทำจากนมสด สด Logo">
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link" data-i18n="nav_home">หน้าแรก</a>
+                <a href="#menu" class="nav-link" data-i18n="nav_menu">เมนูแนะนำ</a>
+                <a href="#atmosphere" class="nav-link" data-i18n="nav_vibe">บรรยากาศ</a>
+                <a href="#contact" class="nav-link" data-i18n="nav_contact">ติดต่อเรา</a>
+            </div>
+            <div class="nav-actions">
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="th">TH</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <a href="#" class="btn btn-primary neon-btn" data-i18n="btn_delivery">สั่งเดลิเวอรี่</a>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-bg" style="background-image: url('assets/atmosphere/493940943_2527267730945907_8741123150059989016_n.jpg');"></div>
+        <div class="hero-content">
+            <h1 class="hero-title"><span data-i18n="hero_title_1">ร้านนมสดทำจากนมสด สด</span><span class="neon-text" data-i18n="hero_title_2">เปิดตี้</span></h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">จุดเช็คอินความอร่อยยามค่ำคืน นมสดแท้ ขนมปังปิ้งฉ่ำๆ บรรยากาศสุดชิล</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-outline neon-btn-outline" data-i18n="btn_view_menu">ดูเมนูทั้งหมด</a>
+                <a href="#" class="btn btn-primary neon-btn"><i class="fas fa-map-marker-alt"></i> <span data-i18n="btn_directions">เส้นทางมาร้าน</span></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Signature Menu Section -->
+    <section id="menu" class="section">
+        <div class="container">
+            <h2 class="section-title">Signature <span class="neon-text-pink">Menu</span></h2>
+            <p class="section-desc" data-i18n="menu_desc">เมนูเด็ดที่ใครมาก็ต้องสั่ง หวาน มัน กลมกล่อม</p>
+            
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="assets/menu/492412841_2527023350970345_4918805182070823305_n.jpg" alt="นมสดบราวน์ชูการ์" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_1_title">ปังปิ้งแยม</h3>
+                        <p data-i18n="menu_1_desc">ความหวานที่ลงตัว สดชื่นตื่นเต็มตา</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="assets/menu/492942909_2528367987502548_811911000064678643_n.jpg" alt="ขนมปังปิ้งเนยนม" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_2_title">เฟรนช์ฟรายส์</h3>
+                        <p data-i18n="menu_2_desc">ขนมปังปิ้งกรอบนอกนุ่มใน หอมกรุ่น</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="assets/menu/493473120_2528534147485932_1438962868243656304_n.jpg" alt="เมนูพิเศษ" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_3_title">นมเย็น</h3>
+                        <p data-i18n="menu_3_desc">อร่อยฟินจนต้องบอกต่อ</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="assets/menu/44318093_775478239458207_3282462492936110080_n.jpg" alt="เมนูเด็ด" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_4_title">ปังปิ้งช็อกโกแลต</h3>
+                        <p data-i18n="menu_4_desc">เติมความสดชื่นยามค่ำคืน</p>
+                    </div>
+                </div>
+                 <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="assets/menu/493540617_2527023530970327_8570458719034524791_n.jpg" alt="เมนูเด็ด" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_5_title">ปังปิ้งไมโล</h3>
+                        <p data-i18n="menu_5_desc">แบ่งปันความอร่อยกับเพื่อนๆ</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="assets/menu/492846847_2529634777375869_7035050521733813971_n.jpg" alt="เมนูเด็ด" class="menu-img">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_6_title">ปังเย็น</h3>
+                        <p data-i18n="menu_6_desc">เย็นเจี๊ยบชื่นใจ ดับกระหาย</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atmosphere Section -->
+    <section id="atmosphere" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title">Night <span class="neon-text-blue">Vibe</span></h2>
+            <p class="section-desc" data-i18n="vibe_desc">บรรยากาศชิลๆ แสงสีสุดเท่ ถ่ายรูปมุมไหนก็ปัง</p>
+            
+            <div class="gallery-grid">
+                <img src="assets/atmosphere/492549908_2527277360944944_1235157329857653281_n.jpg" alt="บรรยากาศร้าน 1" class="gallery-img item-tall">
+                <img src="assets/atmosphere/461514505_2344750892530926_8616067714999523478_n.jpg" alt="บรรยากาศร้าน 2" class="gallery-img">
+                <img src="assets/atmosphere/494147542_2529628654043148_5498278050551664507_n.jpg" alt="บรรยากาศร้าน 3" class="gallery-img">
+                <img src="assets/atmosphere/492518988_2527277434278270_2006123765050258299_n.jpg" alt="บรรยากาศร้าน 4" class="gallery-img item-wide">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact Section -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <img src="assets/logo.png" alt="ร้านนมสดทำจากนมสด สด Logo" class="footer-logo">
+                    <p class="footer-desc" data-i18n="footer_desc">ร้านนมสุดชิลขวัญใจวัยรุ่น เปิดดึก นมอร่อย ขนมปังปิ้งเยี่ยม</p>
+                    <div class="open-hours">
+                        <i class="far fa-clock neon-text"></i>
+                        <div>
+                            <h4 data-i18n="footer_hours_title">เวลาเปิด-ปิด</h4>
+                            <p data-i18n="footer_hours_desc">เปิดทุกวัน 17:00 - 24:00 น.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-actions">
+                    <h3 data-i18n="footer_contact_title">ติดต่อเรา / สั่งอาหาร</h3>
+                    <div class="action-buttons">
+                        <a href="#" class="btn btn-outline neon-btn-outline"><i class="fas fa-map-marked-alt"></i> <span data-i18n="btn_map">ดูแผนที่ร้าน (Google Maps)</span></a>
+                        <a href="#" class="btn btn-primary neon-btn-green"><i class="fab fa-line"></i> <span data-i18n="btn_line">แอดไลน์ / ติดต่อเรา</span></a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://web.facebook.com/watcharappon.paopuree" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span data-i18n="footer_copyright">ร้านนมสดทำจากนมสด สด</span> All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
